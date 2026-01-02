@@ -1,0 +1,3 @@
+Hello from a repository
+where every object identifier
+is 64 hexadecimal characters.
